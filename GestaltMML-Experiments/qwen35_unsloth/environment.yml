@@ -1,0 +1,23 @@
+name: gestalt_mml_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch>=2.2.0
+      - torchvision
+      - pillow
+      - pandas
+      - numpy
+      - pyyaml
+      - tqdm
+      - datasets
+      - accelerate
+      - transformers>=5.0.0
+      - trl>=0.22.0
+      - peft
+      - einops
+      - unsloth
+      - unsloth_zoo

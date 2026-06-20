@@ -1,0 +1,77 @@
+# Зависимости из conda-окружения gestalt_matcher_env (Python 3.12.12),
+# в котором проводилось обучение ArcFace / Buffalo / AdaFace / LVFace.
+#
+# Рекомендуемая установка:
+#   conda create -n gestalt_matcher_env python=3.12 -y
+#   conda activate gestalt_matcher_env
+#   pip install torch==2.9.0 torchvision==0.24.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+
+# PyTorch (CUDA 12.8; ставить отдельной командой выше, если нужен GPU-билд)
+torch==2.9.0
+torchvision==0.24.0
+
+# Core numerics & data
+numpy==1.26.4
+pandas==3.0.1
+scipy==1.14.0
+scikit-learn==1.8.0
+scikit-image==0.26.0
+joblib==1.4.2
+threadpoolctl==3.5.0
+
+# Vision & augmentation
+opencv-python-headless==4.10.0.84
+pillow==10.4.0
+albumentations==1.2.1
+albucore==0.0.12
+qudida==0.0.4
+imageio==2.34.2
+tifffile==2023.7.10
+lazy_loader==0.4
+
+# ONNX / ArcFace backbones
+onnx==1.16.1
+onnx2torch==1.4.1
+
+# Training & logging
+tensorboard==2.14.0
+tensorboard-data-server==0.7.2
+protobuf==5.27.2
+grpcio==1.64.1
+absl-py==2.1.0
+Markdown==3.6
+Werkzeug==3.0.3
+google-auth==2.31.0
+google-auth-oauthlib==1.0.0
+requests-oauthlib==2.0.0
+rsa==4.9
+pyasn1==0.6.0
+pyasn1_modules==0.4.0
+oauthlib==3.2.2
+cachetools==5.3.3
+
+# Plotting (optional debug in crop_align)
+matplotlib==3.7.5
+contourpy==1.1.1
+cycler==0.12.1
+fonttools==4.53.1
+kiwisolver==1.4.5
+pyparsing==3.1.2
+python-dateutil==2.9.0.post0
+
+# Utilities
+requests==2.32.5
+tqdm==4.67.3
+PyYAML==6.0.3
+packaging==24.1
+typing_extensions==4.15.0
+filelock==3.25.2
+fsspec==2024.6.1
+certifi==2026.2.25
+charset-normalizer==3.4.5
+idna==3.11
+urllib3==2.6.3
+six==1.17.0
+pytz==2024.1
+tzdata==2024.1

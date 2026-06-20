@@ -1,0 +1,6 @@
+{
+  "variant": "L",
+  "network": "vit_l_dp005_mask_005",
+  "checkpoint_path": "saved_models/lvface/LVFace-L_Glint360K.pt",
+  "embedding_size": 512
+}

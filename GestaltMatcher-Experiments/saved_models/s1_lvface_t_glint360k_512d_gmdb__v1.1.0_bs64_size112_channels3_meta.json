@@ -1,0 +1,6 @@
+{
+  "variant": "T",
+  "network": "vit_t",
+  "checkpoint_path": "saved_models/lvface/LVFace-T_Glint360K.pt",
+  "embedding_size": 512
+}

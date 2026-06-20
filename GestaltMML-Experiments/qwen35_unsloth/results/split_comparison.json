@@ -1,0 +1,50 @@
+{
+  "pool": {
+    "n_images_with_crops": 1582,
+    "n_syndromes": 307,
+    "n_present_features_notnull": 636
+  },
+  "qwen_split": {
+    "rule": "per syndrome: max(1, floor(10%)) test, seed=42, all crop images",
+    "n_train": 1249,
+    "n_test": 333,
+    "matches_csv_on_disk": true
+  },
+  "vilt_notebook_split": {
+    "rule": "test from present_features not-null; len(class)//10; train=full pool minus test",
+    "n_train": 1569,
+    "n_test": 13
+  },
+  "overlap_qwen_vs_vilt": {
+    "train_jaccard": 0.7847,
+    "test_jaccard": 0.0087,
+    "test_ids_shared": 3,
+    "test_only_qwen": 330,
+    "test_only_vilt": 10
+  },
+  "metrics_not_directly_comparable": true,
+  "qwen_on_current_split": {
+    "sft": {
+      "n": 333,
+      "top1_accuracy": 0.6036036036036037,
+      "top5_accuracy": 0.6036036036036037
+    },
+    "linear_probe": {
+      "backbone": "lora",
+      "n_train": 1249,
+      "n_test": 333,
+      "n_classes": 307,
+      "embedding_dim": 2048,
+      "top1_accuracy": 0.6666666666666666,
+      "top5_accuracy": 0.8138138138138138
+    }
+  },
+  "vilt_notebook_historical_run": {
+    "top1_argmax": 0.75,
+    "top10": 0.847,
+    "top50": 0.916,
+    "top100": 0.945,
+    "n_test_images_saved_run": 379,
+    "note": "Notebook outputs on older GMDB snapshot; not reproducible on v1.1.0 crops pool."
+  }
+}

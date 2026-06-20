@@ -1,0 +1,9 @@
+{
+  "backbone": "lora",
+  "n_train": 1249,
+  "n_test": 333,
+  "n_classes": 307,
+  "embedding_dim": 2048,
+  "top1_accuracy": 0.6696696696696697,
+  "top5_accuracy": 0.8078078078078078
+}

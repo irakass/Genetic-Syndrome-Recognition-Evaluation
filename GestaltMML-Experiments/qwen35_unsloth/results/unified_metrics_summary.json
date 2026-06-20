@@ -1,0 +1,32 @@
+{
+  "vilt": {
+    "model": "vilt",
+    "checkpoint": "qwen35_unsloth/checkpoints/vilt/model.pt",
+    "train_csv": "qwen35_unsloth/data/train.csv",
+    "test_csv": "qwen35_unsloth/data/test.csv",
+    "n_train": 1249,
+    "n_train_aug": 3747,
+    "augment": "both",
+    "n_test": 333,
+    "n_classes": 307,
+    "epochs": 10,
+    "batch_size": 64,
+    "lr": 5e-05,
+    "top1_accuracy": 0.08108108108108109,
+    "top5_accuracy": 0.1021021021021021
+  },
+  "qwen_sft": {
+    "n": 333,
+    "top1_accuracy": 0.6066066066066066,
+    "top5_accuracy": 0.6066066066066066
+  },
+  "qwen_linear_probe": {
+    "backbone": "lora",
+    "n_train": 1249,
+    "n_test": 333,
+    "n_classes": 307,
+    "embedding_dim": 2048,
+    "top1_accuracy": 0.6696696696696697,
+    "top5_accuracy": 0.8078078078078078
+  }
+}

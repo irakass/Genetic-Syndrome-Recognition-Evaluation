@@ -1,0 +1,16 @@
+{
+  "model": "vilt",
+  "checkpoint": "qwen35_unsloth/checkpoints/vilt_notebook/model.pt",
+  "train_csv": "qwen35_unsloth/data/train_notebook.csv",
+  "test_csv": "qwen35_unsloth/data/test_notebook.csv",
+  "n_train": 10602,
+  "n_train_aug": 31806,
+  "augment": "notebook",
+  "n_test": 378,
+  "n_classes": 581,
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 5e-05,
+  "top1_accuracy": 0.7328042328042328,
+  "top5_accuracy": 0.8201058201058201
+}

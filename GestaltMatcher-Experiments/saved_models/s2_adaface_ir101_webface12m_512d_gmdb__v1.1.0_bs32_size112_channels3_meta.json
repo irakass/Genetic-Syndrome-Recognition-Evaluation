@@ -1,0 +1,8 @@
+{
+  "variant": "101",
+  "architecture": "ir_101",
+  "checkpoint_path": "saved_models/adaface/adaface_ir101_webface12m.ckpt",
+  "embedding_size": 512,
+  "bgr_input": true,
+  "pretrain_dataset": "webface12m"
+}

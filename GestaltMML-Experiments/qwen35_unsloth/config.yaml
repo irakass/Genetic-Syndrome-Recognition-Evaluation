@@ -1,0 +1,44 @@
+# Paths are relative to GestaltMML-Experiments repo root (parent of qwen35_unsloth/)
+repo_root: ".."
+
+metadata:
+  image_metadata: "projects/gmdb_metadata_v1.1.0/image_metadata_v1.1.0.tsv"
+  rare_gallery: "projects/gmdb_metadata_v1.1.0/gmdb_rare_gallery_images_v1.1.0.csv"
+  rare_test: "projects/gmdb_metadata_v1.1.0/gmdb_rare_test_images_v1.1.0.csv"
+  frequent_gallery: "projects/gmdb_metadata_v1.1.0/gmdb_frequent_gallery_images_v1.1.0.csv"
+  frequent_test: "projects/gmdb_metadata_v1.1.0/gmdb_frequent_test_images_v1.1.0.csv"
+  hp_json: "projects/hp.json"
+  omim_summarized: "projects/gmdb_metadata_v1.1.0/omim_summarized_1.0.9.json"
+  disease_dict: "inference/disease_dict.json"
+
+images:
+  crops_dir: "projects/gmdb_crops"
+
+output:
+  data_dir: "qwen35_unsloth/data"
+  checkpoints_dir: "qwen35_unsloth/checkpoints"
+  results_dir: "qwen35_unsloth/results"
+
+training:
+  model_name: "unsloth/Qwen3.5-2B"
+  max_seq_length: 2048
+  lora_r: 16
+  lora_alpha: 16
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  num_train_epochs: 1
+  max_steps: -1
+  warmup_steps: 10
+  logging_steps: 5
+  save_steps: 200
+  seed: 42
+  load_in_16bit: true
+
+evaluation:
+  max_new_tokens: 64
+  batch_size: 1
+
+linear_probe:
+  embed_batch_size: 4
+  max_iter: 2000
